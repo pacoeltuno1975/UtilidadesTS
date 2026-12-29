@@ -1,5 +1,5 @@
 {
-  "version": "4.2.1",
-  "url": "https://github.com/pacoeltuno1975/UtilidadesTS/releases/download/v4.2.1/UtilidadesTS.exe",
-  "notes": "Mejoras de TOP Render: visor STL más nítido, dos estados del mobiliario, clasificación de referencias, prompt editable, fondo neutro y ajustes de interfaz y diálogos en español."
+  "version": "4.2.2",
+  "url": "https://github.com/pacoeltuno1975/UtilidadesTS/releases/download/v4.2.2/UtilidadesTS.exe",
+  "notes": "TOP Render: prompts optimizados, capturas frontal e isométrica automáticas, envío rápido a IA, presentación final con logo corporativo y recuerdo de carpetas."
 }
