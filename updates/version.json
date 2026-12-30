@@ -1,5 +1,5 @@
 {
-  "version": "4.2.2",
-  "url": "https://github.com/pacoeltuno1975/UtilidadesTS/releases/download/v4.2.2/UtilidadesTS.exe",
-  "notes": "TOP Render: prompts optimizados, capturas frontal e isométrica automáticas, envío rápido a IA, presentación final con logo corporativo y recuerdo de carpetas."
+  "version": "4.2.3",
+  "url": "https://github.com/pacoeltuno1975/UtilidadesTS/releases/download/v4.2.3/UtilidadesTS.exe",
+  "notes": "TOP Render: identificación automática por colores de sólidos STL, leyendas en el prompt, reorganización del visor y mejor ajuste de cámara."
 }
