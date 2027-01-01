@@ -1,5 +1,5 @@
 {
-  "version": "4.2.3",
-  "url": "https://github.com/pacoeltuno1975/UtilidadesTS/releases/download/v4.2.3/UtilidadesTS.exe",
-  "notes": "TOP Render: identificación automática por colores de sólidos STL, leyendas en el prompt, reorganización del visor y mejor ajuste de cámara."
+  "version": "4.2.4",
+  "url": "https://github.com/pacoeltuno1975/UtilidadesTS/releases/download/v4.2.4/UtilidadesTS.exe",
+  "notes": "TOP Render recupera los renders guardados al abrir un proyecto y evita volver a aplicar el logo. La marca corporativa admite nueve posiciones, giro y tamaño de hasta el 100 %."
 }
